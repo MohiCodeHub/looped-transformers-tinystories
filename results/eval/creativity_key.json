@@ -1,0 +1,252 @@
+{
+ "0": {
+  "A": "conv_k4",
+  "B": "cont_k1",
+  "C": "scratch_k4"
+ },
+ "1": {
+  "A": "conv_k4",
+  "B": "cont_k1",
+  "C": "scratch_k4"
+ },
+ "2": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "3": {
+  "A": "conv_k4",
+  "B": "cont_k1",
+  "C": "scratch_k4"
+ },
+ "4": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "5": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "6": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "7": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "8": {
+  "A": "conv_k4",
+  "B": "scratch_k4",
+  "C": "cont_k1"
+ },
+ "9": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "10": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "11": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "12": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "13": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "14": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "15": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "16": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "17": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "18": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "19": {
+  "A": "conv_k4",
+  "B": "cont_k1",
+  "C": "scratch_k4"
+ },
+ "20": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "21": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "22": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "23": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "24": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "25": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "26": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "27": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "28": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "29": {
+  "A": "conv_k4",
+  "B": "scratch_k4",
+  "C": "cont_k1"
+ },
+ "30": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "31": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "32": {
+  "A": "conv_k4",
+  "B": "cont_k1",
+  "C": "scratch_k4"
+ },
+ "33": {
+  "A": "conv_k4",
+  "B": "scratch_k4",
+  "C": "cont_k1"
+ },
+ "34": {
+  "A": "conv_k4",
+  "B": "scratch_k4",
+  "C": "cont_k1"
+ },
+ "35": {
+  "A": "conv_k4",
+  "B": "scratch_k4",
+  "C": "cont_k1"
+ },
+ "36": {
+  "A": "conv_k4",
+  "B": "cont_k1",
+  "C": "scratch_k4"
+ },
+ "37": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "38": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "39": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "40": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "41": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "42": {
+  "A": "scratch_k4",
+  "B": "conv_k4",
+  "C": "cont_k1"
+ },
+ "43": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "44": {
+  "A": "scratch_k4",
+  "B": "cont_k1",
+  "C": "conv_k4"
+ },
+ "45": {
+  "A": "conv_k4",
+  "B": "scratch_k4",
+  "C": "cont_k1"
+ },
+ "46": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "47": {
+  "A": "cont_k1",
+  "B": "conv_k4",
+  "C": "scratch_k4"
+ },
+ "48": {
+  "A": "cont_k1",
+  "B": "scratch_k4",
+  "C": "conv_k4"
+ },
+ "49": {
+  "A": "conv_k4",
+  "B": "scratch_k4",
+  "C": "cont_k1"
+ }
+}

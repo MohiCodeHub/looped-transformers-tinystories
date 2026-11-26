@@ -1,0 +1,6 @@
+# torch is NOT listed: the RunPod PyTorch template already has a CUDA build installed,
+# and reinstalling it can pull a mismatched version.
+numpy
+datasets
+tokenizers
+matplotlib

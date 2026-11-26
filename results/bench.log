@@ -1,0 +1,12 @@
+  copies=1 job 1: 1211k tok/s
+BENCH copies=1 total=1211k tok/s
+  copies=2 job 1: 555k tok/s
+  copies=2 job 2: 556k tok/s
+BENCH copies=2 total=1111k tok/s
+  copies=3 job 1: 371k tok/s
+  copies=3 job 2: 370k tok/s
+  copies=3 job 3: 370k tok/s
+BENCH copies=3 total=1111k tok/s
+memory.used [MiB], memory.total [MiB]
+0 MiB, 97887 MiB
+BENCH DONE

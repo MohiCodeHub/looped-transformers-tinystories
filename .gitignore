@@ -1,0 +1,11 @@
+# Model weights are published as GitHub Release assets (several exceed GitHub's 100 MB limit)
+*.pt
+*.tmp
+results/resume/
+# Pod-side data (rebuilt by prepare.py) and local sync bookkeeping
+/data/
+results/.manifest.json
+results/sync.log
+results/runs/*/DONE
+__pycache__/
+.DS_Store
